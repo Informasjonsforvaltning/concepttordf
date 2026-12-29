@@ -88,7 +88,7 @@ def xdoctest(session: Session) -> None:
     session.run("python", "-m", "xdoctest", package, *args)
 
 
-@session(python="3.12")
+@session(python="3.13")
 def docs(session: Session) -> None:
     """Build the documentation."""
     session.install(".")
